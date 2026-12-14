@@ -1,0 +1,21 @@
+%%{init: {"theme": "base", "look": "classic", "htmlLabels": false, "themeVariables": {"fontFamily": "Arial", "fontSize": "16px", "primaryColor": "#ffffff", "primaryTextColor": "#222222", "primaryBorderColor": "#888888", "secondaryColor": "#ffffff", "tertiaryColor": "#ffffff", "lineColor": "#888888"}, "themeCSS": "marker[id$=pointStart] path { stroke: none; transform-origin: 0 0; transform: translate(1.583333px, 0.833333px) scale(0.833333); } marker[id$=pointEnd] path { stroke: none; transform-origin: 0 0; transform: translate(0.583333px, 0.833333px) scale(0.833333); }"}}%%
+%% Align arrow tips with the outside edge of the 1px node borders.
+block-beta
+    columns 5
+
+    UI["React frontend"]:2 space:3
+    space:5
+    API["Python API<br/>Pydantic + sessions"]:2 space:3
+    space:5
+    AGENT["Recipe agent runtime<br/>LangChain + LangGraph"]:2 space LLM["OpenRouter<br/>Recipe generation"]:2
+    space:5
+    TOOLS["Agent tool layer<br/>Database + API calls"]:2 space REFERENCE["OpenRouter web search<br/>Estimated storage days"]:2
+    space:5
+    DB[("PostgreSQL<br/>Data + workflow state")]:2 space:3
+
+    UI <--> API
+    API <--> AGENT
+    AGENT <--> TOOLS
+    TOOLS <--> DB
+    AGENT <--> LLM
+    TOOLS <--> REFERENCE

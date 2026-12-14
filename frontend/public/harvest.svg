@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" fill="none">
+  <defs>
+    <path id="leaf" d="M0 0C-2-31 10-54 42-62C45-35 30-9 0 0Z"/>
+    <g id="stem" stroke-linecap="round">
+      <path d="M2 0Q26-67 15-134" stroke="#32573b" stroke-width="3"/>
+      <g fill="#386646">
+        <path d="M14-38Q-13-55 0-80Q19-64 14-38M18-64Q36-100 53-91Q49-73 18-64M18-82Q-6-97 5-119Q20-111 18-82M17-107Q25-137 38-127Q42-117 17-107M15-121Q-8-143 12-159Q23-150 15-121"/>
+        <path d="M8-20Q18-47 41-46Q39-25 8-20"/>
+      </g>
+    </g>
+    <path id="seed" d="M0 0q7-8 10-2q3 7-10 2" fill="#fae6a3"/>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in"/>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <ellipse cx="279" cy="236" rx="202" ry="14" fill="#bdcfad"/>
+  <g filter="url(#grain)">
+    <!-- Sourdough with diagonal scoring -->
+    <g transform="rotate(-28 298 127)">
+      <rect x="143" y="58" width="307" height="133" rx="68" fill="#ac592a"/>
+      <rect x="140" y="49" width="305" height="128" rx="64" fill="#dc8d38"/>
+      <path d="M156 87Q178 45 216 49L370 49Q428 45 439 104Q407 81 382 96Q336 123 287 102T192 89Z" fill="#f7b952"/>
+      <path fill="#ffe3a0" d="M210 52Q263 60 256 132Q239 95 191 57ZM275 49Q329 61 320 139Q307 91 255 54ZM346 49Q403 60 387 128Q377 84 324 52Z"/>
+      <path d="M194 56Q235 77 254 132Q214 85 194 83Q184 72 194 56M257 54Q296 74 319 139Q294 103 263 85Q249 76 257 54M324 54Q366 70 386 127Q354 88 332 82Q316 72 324 54" fill="#bf692c"/>
+      <use href="#seed" x="281" y="127"/><use href="#seed" x="372" y="89"/><use href="#seed" x="399" y="107"/><use href="#seed" x="358" y="136"/><use href="#seed" x="240" y="66"/>
+    </g>
+    <!-- Dark greens and young leaves -->
+    <g transform="translate(230 190)">
+      <path d="M0 0Q-81-5-108-38Q-149-48-123-77Q-155-110-110-106Q-122-146-80-122Q-67-170-40-122Q-19-168-10-114Q34-131 9-76Q40-49 0 0" fill="#598844"/>
+      <path d="M0 0L-73-101M-29-42L-101-64M-46-65L-39-103" stroke="#c1cc72" stroke-width="5" stroke-linecap="round"/>
+      <use href="#leaf" transform="translate(-8 -11) rotate(-86) scale(1.7)" fill="#2c6947"/>
+      <use href="#leaf" transform="translate(-25 3) rotate(-25) scale(1.56)" fill="#a2b945"/>
+    </g>
+    <use href="#stem" transform="translate(163 192) rotate(-52)"/>
+    <use href="#stem" transform="translate(366 240) rotate(39) scale(.87)"/>
+    <use href="#stem" transform="translate(149 220) rotate(-26) scale(.73)"/>
+    <!-- Tomato -->
+    <g transform="rotate(-9 212 189)">
+      <path d="M209 132Q256 104 287 152C324 206 265 261 208 248C135 256 108 180 156 144Q176 126 209 132Z" fill="#cc4021"/>
+      <path d="M206 134Q250 112 277 152Q311 217 237 237Q156 255 142 185Q137 132 206 134" fill="#f65b2a"/>
+      <path d="M201 143Q155 137 153 185M242 148Q255 150 260 162" stroke="#ff9560" stroke-width="6" stroke-linecap="round"/>
+      <path d="M211 134Q190 106 166 115L197 134Q166 132 164 147Q193 142 208 146Q201 164 207 172L221 147Q243 149 258 138L225 134L245 113Q230 113 211 134Z" fill="#234d31"/>
+      <path d="M210 139Q200 120 215 97" stroke="#305a35" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <!-- A red onion -->
+    <g transform="translate(347 185) rotate(13)">
+      <path d="M-7-81C-8-54-55-45-57-8C-62 49-26 61 6 61C55 63 76 9 48-30C35-46 8-54 6-82Z" fill="#894052"/>
+      <path d="M-5-69C-3-52-47-45-47 1C-44 35-17 51 9 51Q48 43 41-7C39-31 8-48 3-70Z" fill="#c96369"/>
+      <path d="M-3-58Q-58 13-11 45M2-58Q-21 13 4 46M10-49Q56-1 24 31" stroke="#f0a189" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M1-68L-6-90M0-74L11-91M-6-67L-15-80" stroke="#926043" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(270 233)">
+      <use href="#leaf" transform="rotate(-53) scale(.9)" fill="#427840"/>
+      <use href="#leaf" transform="rotate(23) scale(.86)" fill="#698f40"/>
+      <use href="#leaf" transform="rotate(68) scale(.82)" fill="#355e37"/>
+      <path d="M0 0L-16-45M1 0L37-25M1 0L38 9" stroke="#b5c766" stroke-width="2.5"/>
+    </g>
+  </g>
+  <g stroke="#5b7947" stroke-width="3.3" stroke-linecap="round">
+    <path d="M69 82L51 75M81 66L72 48M445 193L467 183M451 205L475 207"/>
+    <path d="M164 39v-23M151 27h24M461 103v-17M452 95h18"/>
+  </g>
+</svg>
